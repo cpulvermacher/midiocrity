@@ -26,5 +26,5 @@
         "lil-gui": "^0.21.0",
         "three": "^0.184.0"
     },
-    "packageManager": "pnpm@12.4.1"
+    "packageManager": "pnpm@12.30.1"
 }
